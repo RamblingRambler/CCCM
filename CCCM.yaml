@@ -1,0 +1,8 @@
+version: 1
+name: CCCM
+script: CCCMBridge
+help: Camera Control Mod commands
+subs:
+  - name: list
+    func: List
+    help: Lists saved camera routes
